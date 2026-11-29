@@ -11,7 +11,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "submission"
-NAME = "23RAI402RL_TeamNoX_MultiAgentAutonomousDeliveryFleet"
+NAME = "23RAI402RL_TeamNo16_MultiAgentAutonomousDeliveryFleet"
 
 
 def main() -> int:
