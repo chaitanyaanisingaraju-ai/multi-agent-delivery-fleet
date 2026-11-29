@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+.vscode/
+models/*.zip
+models/*.json
+models/*.npz
+results/*.csv
+results/*.json
+results/*.zip
+results/*.png
+.python-path
+!models/fleet_*.npz
+!models/fleet_*.json
+!results/fleet_*.csv
+!results/fleet_*.png
+!results/console_preview.png
+!results/report_numbers.json
+!results/decision_trace.json
+!results/seed_evaluation.csv
+# report, slides and Task 2 are submitted separately (and kept out of the public code
+# repository so the plagiarism check does not match the report against it)
+report/
+task2/
+presentation/
+submission/

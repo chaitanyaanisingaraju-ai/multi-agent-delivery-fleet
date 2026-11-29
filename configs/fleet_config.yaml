@@ -1,0 +1,33 @@
+# Delivery-fleet settings.  Anything omitted falls back to the defaults in
+# src/delivery_fleet/{floor,sim,trainer}.py; every training value can also be
+# overridden on the command line (py -3 scripts\train_fleet.py --help).
+
+floor:
+  aisles: 14                   # parallel picking aisles
+  bays: 9                      # positions along an aisle (rows 0, 4 and 8 are the main cross-aisles)
+  # changing the layout changes the problem: retrain afterwards
+
+fleet:
+  n_robots: 8
+  horizon: 600                 # ticks in one shift
+  arrival_rate: 0.10           # orders per tick; ~70 orders a shift, slightly more than 8 robots can carry
+  failure_rate: 0.0006         # breakdowns per robot per tick (~3 a day across the fleet)
+  k_tasks: 6                   # packages a robot weighs up at once
+
+training:
+  method: ccem_rl              # ccem_rl | ccem | cem_rl | cem | dqn
+  mode: cooperative            # cooperative | competitive | mixed
+  generations: 120
+  population: 12               # per species; the shared warm start uses twice this
+  collaborations: 2
+  shared_fraction: 0.5         # first half: one shared policy; second half: one species per robot
+  specialise_sigma: 0.15
+  rl_fraction: 0.25            # share of each CEM sample that takes policy-gradient steps
+  actor_steps: 10
+  actor_lr: 0.001
+  critic_updates: 300
+  recorded_episodes: 32
+  validate_every: 5
+  validation_seeds: [9001, 9002, 9003, 9004, 9005, 9006, 9007, 9008, 9009, 9010, 9011, 9012]
+  seed: 7
+  workers: 0                   # 0 = auto (CPU cores - 1, at most 12)

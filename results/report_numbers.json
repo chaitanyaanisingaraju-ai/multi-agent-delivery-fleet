@@ -1,0 +1,103 @@
+{
+  "dispatch_val": 67.72382070287287,
+  "reward_first_gen_mean": -33.5209660041781,
+  "reward_last20_mean": 69.04042026858916,
+  "seeds": {
+    "ccem_rl_cooperative": {
+      "runs": 3,
+      "final_mean": 69.50654698311891,
+      "final_std_between_runs": 1.1958446521006154,
+      "best_mean": 71.95580620051214
+    },
+    "cem_cooperative": {
+      "runs": 3,
+      "final_mean": 70.76675736797814,
+      "final_std_between_runs": 0.5376954632261197,
+      "best_mean": 72.67019941800788
+    },
+    "dqn_cooperative": {
+      "runs": 3,
+      "final_mean": 22.14144641341466,
+      "final_std_between_runs": 0.6399624608046544,
+      "best_mean": 31.898765570505137
+    }
+  },
+  "sigma_start": 0.2235200258263003,
+  "sigma_end": 0.013682395995561593,
+  "sensitivity": {
+    "sigma0.3": {
+      "final": 68.74700049710009,
+      "best": 70.08699733702976
+    },
+    "sigma1.0": {
+      "final": 71.4474835788485,
+      "best": 72.88710673585648
+    },
+    "sigma3.0": {
+      "final": 69.76180701768386,
+      "best": 70.71893626935099
+    },
+    "noise0.0": {
+      "final": 70.11744863041874,
+      "best": 72.33151008361526
+    },
+    "noise0.1": {
+      "final": 71.4474835788485,
+      "best": 72.88710673585648
+    },
+    "noise0.3": {
+      "final": 67.91472442826215,
+      "best": 70.23569643446736
+    },
+    "eps0.1": {
+      "final": 13.109387993070579,
+      "best": 32.02511604607727
+    },
+    "eps0.4": {
+      "final": 23.5608971104997,
+      "best": 32.77633472809331
+    },
+    "eps1.0": {
+      "final": 16.536987214451738,
+      "best": 32.45450667653513
+    }
+  },
+  "regret_reference": 72.88710673585648,
+  "regret": {
+    "ccem_rl_cooperative": {
+      "cumulative_regret": 175058.2218633952,
+      "regret_per_shift_last20": 3.846686467267319,
+      "shifts_to_dispatcher_level": 3072,
+      "seconds": 387.27781653404236,
+      "shifts": 23040
+    },
+    "ccem_cooperative": {
+      "cumulative_regret": 196121.7202628671,
+      "regret_per_shift_last20": 3.9633986329312023,
+      "shifts_to_dispatcher_level": 4032,
+      "seconds": 296.6390461921692,
+      "shifts": 23040
+    },
+    "cem_rl_cooperative": {
+      "cumulative_regret": 170491.91602067178,
+      "regret_per_shift_last20": 4.243892691703862,
+      "shifts_to_dispatcher_level": 3072,
+      "seconds": 460.5558457374573,
+      "shifts": 23040
+    },
+    "cem_cooperative": {
+      "cumulative_regret": 167394.10496107079,
+      "regret_per_shift_last20": 1.0937014427145761,
+      "shifts_to_dispatcher_level": 4032,
+      "seconds": 310.30245757102966,
+      "shifts": 23040
+    },
+    "dqn_cooperative": {
+      "cumulative_regret": 363715.9770742181,
+      "regret_per_shift_last20": 50.58791704947448,
+      "shifts_to_dispatcher_level": null,
+      "seconds": 391.0008931159973,
+      "shifts": 7680
+    }
+  }
+}

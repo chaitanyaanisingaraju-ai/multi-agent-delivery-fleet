@@ -1,0 +1,200 @@
+
+=== ccem_rl_cooperative: method=ccem_rl mode=cooperative robots=8 generations=120 population=12 ===
+gen    0 | train   -33.5 (best    63.6) | val    42.4  delivered  52.0  on-time 61% | critic  0.090 |     7s
+gen    5 | train    38.9 (best    78.9) | val    64.5  delivered  55.4  on-time 69% | critic  0.088 |    28s
+gen   10 | train    58.2 (best    78.6) | val    63.2  delivered  56.7  on-time 67% | critic  0.086 |    47s
+gen   15 | train    60.3 (best    85.1) | val    69.0  delivered  58.0  on-time 69% | critic  0.078 |    66s
+gen   20 | train    67.8 (best    88.9) | val    68.5  delivered  57.1  on-time 70% | critic  0.080 |    85s
+gen   25 | train    66.8 (best    85.7) | val    70.2  delivered  57.9  on-time 71% | critic  0.083 |   104s
+gen   30 | train    70.7 (best    93.5) | val    66.9  delivered  57.5  on-time 70% | critic  0.079 |   123s
+gen   35 | train    66.3 (best    90.1) | val    71.4  delivered  57.8  on-time 70% | critic  0.073 |   143s
+gen   40 | train    72.9 (best    95.1) | val    70.3  delivered  58.1  on-time 69% | critic  0.077 |   162s
+gen   45 | train    67.3 (best    88.7) | val    69.2  delivered  57.4  on-time 71% | critic  0.074 |   181s
+gen   50 | train    71.1 (best    90.8) | val    69.1  delivered  56.8  on-time 73% | critic  0.077 |   200s
+gen   55 | train    68.8 (best    88.5) | val    70.8  delivered  57.1  on-time 71% | critic  0.078 |   219s
+--- specialising: 8 species, one per robot ---
+gen   60 | train    67.0 (best    80.3) | val    71.1  delivered  57.2  on-time 73% | critic    nan |   237s
+gen   65 | train    68.3 (best    74.3) | val    70.1  delivered  56.6  on-time 72% | critic    nan |   250s
+gen   70 | train    68.5 (best    85.0) | val    70.1  delivered  56.8  on-time 72% | critic    nan |   263s
+gen   75 | train    67.7 (best    77.8) | val    68.4  delivered  56.3  on-time 74% | critic    nan |   276s
+gen   80 | train    73.1 (best    91.1) | val    68.9  delivered  57.1  on-time 70% | critic    nan |   289s
+gen   85 | train    76.6 (best    96.2) | val    70.4  delivered  57.2  on-time 73% | critic    nan |   302s
+gen   90 | train    65.5 (best    75.0) | val    68.3  delivered  56.3  on-time 71% | critic    nan |   315s
+gen   95 | train    69.5 (best    83.1) | val    66.8  delivered  56.2  on-time 70% | critic    nan |   327s
+gen  100 | train    69.0 (best    78.8) | val    68.8  delivered  56.2  on-time 71% | critic    nan |   340s
+gen  105 | train    63.7 (best    72.7) | val    67.3  delivered  56.4  on-time 70% | critic    nan |   352s
+gen  110 | train    70.1 (best    76.6) | val    67.9  delivered  56.6  on-time 70% | critic    nan |   365s
+gen  115 | train    63.1 (best    73.8) | val    67.7  delivered  56.3  on-time 71% | critic    nan |   377s
+gen  119 | train    58.7 (best    65.1) | val    68.8  delivered  56.6  on-time 71% | critic    nan |   387s
+best validation fleet score 71.1 at generation 60 (23040 episodes, 387s) -> models/fleet_ccem_rl_cooperative.npz
+
+=== ccem_rl_mixed: method=ccem_rl mode=mixed robots=8 generations=120 population=12 ===
+gen    0 | train   -33.5 (best    63.6) | val    42.4  delivered  52.0  on-time 61% | critic  0.052 |     6s
+gen    5 | train    35.4 (best    79.5) | val    64.8  delivered  56.0  on-time 67% | critic  0.076 |    26s
+gen   10 | train    60.4 (best    80.4) | val    65.4  delivered  56.2  on-time 70% | critic  0.080 |    44s
+gen   15 | train    61.9 (best    83.8) | val    67.8  delivered  56.9  on-time 72% | critic  0.085 |    63s
+gen   20 | train    66.9 (best    90.8) | val    68.0  delivered  57.5  on-time 68% | critic  0.083 |    82s
+gen   25 | train    69.9 (best    86.3) | val    70.5  delivered  57.3  on-time 70% | critic  0.084 |   101s
+gen   30 | train    71.3 (best    92.6) | val    69.0  delivered  57.4  on-time 70% | critic  0.079 |   120s
+gen   35 | train    67.8 (best    91.4) | val    70.8  delivered  58.0  on-time 72% | critic  0.075 |   139s
+gen   40 | train    74.1 (best    95.9) | val    72.1  delivered  58.2  on-time 72% | critic  0.081 |   158s
+gen   45 | train    68.2 (best    86.9) | val    70.4  delivered  57.2  on-time 71% | critic  0.079 |   177s
+gen   50 | train    72.3 (best    94.0) | val    71.9  delivered  58.0  on-time 73% | critic  0.082 |   196s
+gen   55 | train    69.0 (best    92.9) | val    69.3  delivered  56.8  on-time 72% | critic  0.083 |   216s
+--- specialising: 8 species, one per robot ---
+gen   60 | train    66.8 (best    83.3) | val    71.3  delivered  57.6  on-time 73% | critic    nan |   234s
+gen   65 | train    68.7 (best    75.3) | val    68.8  delivered  57.0  on-time 74% | critic    nan |   247s
+gen   70 | train    69.0 (best    82.6) | val    68.3  delivered  57.0  on-time 70% | critic    nan |   259s
+gen   75 | train    72.1 (best    79.7) | val    70.8  delivered  57.4  on-time 71% | critic    nan |   272s
+gen   80 | train    73.0 (best    86.8) | val    69.7  delivered  56.9  on-time 73% | critic    nan |   285s
+gen   85 | train    79.5 (best    96.3) | val    70.7  delivered  57.7  on-time 74% | critic    nan |   298s
+gen   90 | train    65.5 (best    71.9) | val    69.4  delivered  57.6  on-time 72% | critic    nan |   311s
+gen   95 | train    70.3 (best    85.2) | val    69.0  delivered  57.3  on-time 71% | critic    nan |   324s
+gen  100 | train    67.9 (best    74.8) | val    68.1  delivered  56.8  on-time 72% | critic    nan |   336s
+gen  105 | train    68.3 (best    76.9) | val    69.1  delivered  57.1  on-time 72% | critic    nan |   348s
+gen  110 | train    72.9 (best    81.2) | val    69.4  delivered  56.7  on-time 71% | critic    nan |   361s
+gen  115 | train    64.8 (best    72.5) | val    70.1  delivered  57.3  on-time 73% | critic    nan |   373s
+gen  119 | train    63.3 (best    67.0) | val    69.5  delivered  57.4  on-time 71% | critic    nan |   383s
+best validation fleet score 69.5 at generation 119 (23040 episodes, 383s) -> models/fleet_ccem_rl_mixed.npz
+
+=== ccem_rl_competitive: method=ccem_rl mode=competitive robots=8 generations=120 population=12 ===
+gen    0 | train   -39.0 (best    42.9) | val    17.3  delivered  42.2  on-time 51% | critic  0.018 |     6s
+gen    5 | train    32.2 (best    75.7) | val    62.0  delivered  53.4  on-time 68% | critic  0.059 |    26s
+gen   10 | train    59.6 (best    80.7) | val    65.3  delivered  56.1  on-time 71% | critic  0.094 |    45s
+gen   15 | train    63.1 (best    84.0) | val    69.7  delivered  57.8  on-time 69% | critic  0.124 |    64s
+gen   20 | train    68.6 (best    89.1) | val    68.2  delivered  56.8  on-time 70% | critic  0.142 |    82s
+gen   25 | train    71.2 (best    88.2) | val    68.8  delivered  57.0  on-time 72% | critic  0.159 |   100s
+gen   30 | train    72.1 (best    88.6) | val    69.9  delivered  58.0  on-time 73% | critic  0.175 |   119s
+gen   35 | train    69.4 (best    88.8) | val    68.3  delivered  57.5  on-time 70% | critic  0.180 |   138s
+gen   40 | train    75.1 (best   102.6) | val    69.7  delivered  57.3  on-time 75% | critic  0.192 |   157s
+gen   45 | train    69.0 (best    90.2) | val    72.8  delivered  57.2  on-time 73% | critic  0.197 |   176s
+gen   50 | train    72.9 (best    92.6) | val    70.8  delivered  57.5  on-time 72% | critic  0.195 |   195s
+gen   55 | train    70.2 (best    94.7) | val    69.4  delivered  57.1  on-time 72% | critic  0.185 |   213s
+--- specialising: 8 species, one per robot ---
+gen   60 | train    68.3 (best    80.1) | val    71.5  delivered  57.2  on-time 73% | critic    nan |   230s
+gen   65 | train    63.5 (best    72.4) | val    69.3  delivered  57.1  on-time 74% | critic    nan |   244s
+gen   70 | train    70.5 (best    85.5) | val    69.5  delivered  56.9  on-time 74% | critic    nan |   258s
+gen   75 | train    74.6 (best    80.7) | val    71.8  delivered  57.4  on-time 74% | critic    nan |   271s
+gen   80 | train    72.1 (best    92.3) | val    70.3  delivered  56.9  on-time 73% | critic    nan |   285s
+gen   85 | train    78.1 (best    90.3) | val    68.8  delivered  56.7  on-time 72% | critic    nan |   298s
+gen   90 | train    68.3 (best    78.9) | val    70.2  delivered  56.9  on-time 73% | critic    nan |   310s
+gen   95 | train    72.2 (best    85.8) | val    70.7  delivered  56.8  on-time 74% | critic    nan |   323s
+gen  100 | train    68.1 (best    74.3) | val    68.8  delivered  55.9  on-time 74% | critic    nan |   335s
+gen  105 | train    66.6 (best    70.7) | val    70.6  delivered  56.2  on-time 74% | critic    nan |   348s
+gen  110 | train    67.9 (best    79.3) | val    69.4  delivered  56.3  on-time 74% | critic    nan |   360s
+gen  115 | train    64.1 (best    76.0) | val    70.5  delivered  56.1  on-time 75% | critic    nan |   373s
+gen  119 | train    60.3 (best    67.0) | val    69.5  delivered  56.2  on-time 73% | critic    nan |   383s
+best validation fleet score 69.5 at generation 119 (23040 episodes, 383s) -> models/fleet_ccem_rl_competitive.npz
+
+=== ccem_cooperative: method=ccem mode=cooperative robots=8 generations=120 population=12 ===
+gen    0 | train   -33.5 (best    63.6) | val    42.4  delivered  52.0  on-time 61% | critic    nan |     5s
+gen    5 | train    34.8 (best    81.6) | val    64.3  delivered  55.5  on-time 71% | critic    nan |    19s
+gen   10 | train    53.0 (best    76.2) | val    64.1  delivered  55.8  on-time 69% | critic    nan |    32s
+gen   15 | train    60.5 (best    81.0) | val    65.8  delivered  56.5  on-time 70% | critic    nan |    44s
+gen   20 | train    67.3 (best    86.9) | val    68.6  delivered  57.7  on-time 70% | critic    nan |    56s
+gen   25 | train    68.7 (best    89.2) | val    67.1  delivered  57.2  on-time 70% | critic    nan |    68s
+gen   30 | train    70.3 (best    87.8) | val    68.3  delivered  57.6  on-time 69% | critic    nan |    80s
+gen   35 | train    67.7 (best    89.3) | val    68.3  delivered  57.1  on-time 70% | critic    nan |    92s
+gen   40 | train    72.3 (best    93.8) | val    66.7  delivered  57.1  on-time 67% | critic    nan |   104s
+gen   45 | train    67.0 (best    89.4) | val    72.9  delivered  58.2  on-time 71% | critic    nan |   116s
+gen   50 | train    71.2 (best    89.3) | val    71.4  delivered  58.6  on-time 66% | critic    nan |   129s
+gen   55 | train    68.7 (best    89.0) | val    71.1  delivered  58.2  on-time 70% | critic    nan |   141s
+--- specialising: 8 species, one per robot ---
+gen   60 | train    63.1 (best    76.8) | val    69.3  delivered  57.9  on-time 70% | critic    nan |   153s
+gen   65 | train    63.8 (best    73.2) | val    71.9  delivered  58.0  on-time 73% | critic    nan |   166s
+gen   70 | train    67.9 (best    79.0) | val    70.4  delivered  58.6  on-time 71% | critic    nan |   178s
+gen   75 | train    69.7 (best    77.3) | val    68.6  delivered  58.0  on-time 69% | critic    nan |   190s
+gen   80 | train    72.7 (best    89.8) | val    68.0  delivered  57.2  on-time 69% | critic    nan |   202s
+gen   85 | train    77.6 (best    94.8) | val    70.1  delivered  57.9  on-time 67% | critic    nan |   214s
+gen   90 | train    66.2 (best    73.8) | val    70.3  delivered  57.7  on-time 68% | critic    nan |   226s
+gen   95 | train    68.3 (best    85.1) | val    70.6  delivered  58.1  on-time 68% | critic    nan |   238s
+gen  100 | train    67.6 (best    77.0) | val    69.5  delivered  58.0  on-time 70% | critic    nan |   250s
+gen  105 | train    67.4 (best    71.2) | val    67.1  delivered  56.8  on-time 69% | critic    nan |   263s
+gen  110 | train    66.3 (best    74.5) | val    68.4  delivered  57.3  on-time 68% | critic    nan |   275s
+gen  115 | train    66.4 (best    75.3) | val    66.4  delivered  56.9  on-time 69% | critic    nan |   287s
+gen  119 | train    57.2 (best    67.1) | val    65.4  delivered  56.8  on-time 67% | critic    nan |   297s
+best validation fleet score 71.9 at generation 65 (23040 episodes, 297s) -> models/fleet_ccem_cooperative.npz
+
+=== cem_rl_cooperative: method=cem_rl mode=cooperative robots=8 generations=120 population=12 ===
+gen    0 | train   -33.5 (best    63.6) | val    42.4  delivered  52.0  on-time 61% | critic  0.090 |     6s
+gen    5 | train    38.9 (best    78.9) | val    64.5  delivered  55.4  on-time 69% | critic  0.088 |    26s
+gen   10 | train    58.2 (best    78.6) | val    63.2  delivered  56.7  on-time 67% | critic  0.086 |    45s
+gen   15 | train    60.3 (best    85.1) | val    69.0  delivered  58.0  on-time 69% | critic  0.078 |    64s
+gen   20 | train    67.8 (best    88.9) | val    68.5  delivered  57.1  on-time 70% | critic  0.080 |    82s
+gen   25 | train    66.8 (best    85.7) | val    70.2  delivered  57.9  on-time 71% | critic  0.083 |   102s
+gen   30 | train    70.7 (best    93.5) | val    66.9  delivered  57.5  on-time 70% | critic  0.079 |   121s
+gen   35 | train    66.3 (best    90.1) | val    71.4  delivered  57.8  on-time 70% | critic  0.073 |   140s
+gen   40 | train    72.9 (best    95.1) | val    70.3  delivered  58.1  on-time 69% | critic  0.077 |   159s
+gen   45 | train    67.3 (best    88.7) | val    69.2  delivered  57.4  on-time 71% | critic  0.074 |   178s
+gen   50 | train    71.1 (best    90.8) | val    69.1  delivered  56.8  on-time 73% | critic  0.077 |   198s
+gen   55 | train    68.8 (best    88.5) | val    70.8  delivered  57.1  on-time 71% | critic  0.078 |   217s
+gen   60 | train    68.0 (best    84.9) | val    69.3  delivered  57.0  on-time 72% | critic  0.075 |   237s
+gen   65 | train    69.0 (best    89.6) | val    69.7  delivered  56.3  on-time 72% | critic  0.070 |   256s
+gen   70 | train    71.7 (best    87.9) | val    69.9  delivered  57.0  on-time 72% | critic  0.073 |   276s
+gen   75 | train    70.7 (best    86.6) | val    69.1  delivered  56.6  on-time 74% | critic  0.077 |   295s
+gen   80 | train    68.7 (best    90.4) | val    69.9  delivered  56.4  on-time 75% | critic  0.077 |   315s
+gen   85 | train    65.0 (best    81.3) | val    67.7  delivered  55.8  on-time 73% | critic  0.076 |   335s
+gen   90 | train    69.8 (best    81.9) | val    69.9  delivered  56.4  on-time 75% | critic  0.076 |   355s
+gen   95 | train    71.6 (best    97.3) | val    66.9  delivered  55.9  on-time 72% | critic  0.071 |   376s
+gen  100 | train    66.7 (best   101.5) | val    67.6  delivered  56.6  on-time 73% | critic  0.075 |   396s
+gen  105 | train    66.3 (best    90.4) | val    68.6  delivered  57.2  on-time 74% | critic  0.074 |   416s
+gen  110 | train    63.5 (best    88.5) | val    67.1  delivered  56.2  on-time 72% | critic  0.076 |   433s
+gen  115 | train    67.1 (best    85.3) | val    67.6  delivered  56.2  on-time 74% | critic  0.073 |   448s
+gen  119 | train    65.2 (best    78.1) | val    64.8  delivered  55.4  on-time 73% | critic  0.077 |   461s
+best validation fleet score 71.4 at generation 35 (23040 episodes, 461s) -> models/fleet_cem_rl_cooperative.npz
+
+=== cem_cooperative: method=cem mode=cooperative robots=8 generations=120 population=12 ===
+gen    0 | train   -33.5 (best    63.6) | val    42.4  delivered  52.0  on-time 61% | critic    nan |     5s
+gen    5 | train    34.8 (best    81.6) | val    64.3  delivered  55.5  on-time 71% | critic    nan |    19s
+gen   10 | train    53.0 (best    76.2) | val    64.1  delivered  55.8  on-time 69% | critic    nan |    31s
+gen   15 | train    60.5 (best    81.0) | val    65.8  delivered  56.5  on-time 70% | critic    nan |    44s
+gen   20 | train    67.3 (best    86.9) | val    68.6  delivered  57.7  on-time 70% | critic    nan |    56s
+gen   25 | train    68.7 (best    89.2) | val    67.1  delivered  57.2  on-time 70% | critic    nan |    69s
+gen   30 | train    70.3 (best    87.8) | val    68.3  delivered  57.6  on-time 69% | critic    nan |    81s
+gen   35 | train    67.7 (best    89.3) | val    68.3  delivered  57.1  on-time 70% | critic    nan |    95s
+gen   40 | train    72.3 (best    93.8) | val    66.7  delivered  57.1  on-time 67% | critic    nan |   108s
+gen   45 | train    67.0 (best    89.4) | val    72.9  delivered  58.2  on-time 71% | critic    nan |   121s
+gen   50 | train    71.2 (best    89.3) | val    71.4  delivered  58.6  on-time 66% | critic    nan |   133s
+gen   55 | train    68.7 (best    89.0) | val    71.1  delivered  58.2  on-time 70% | critic    nan |   146s
+gen   60 | train    67.7 (best    85.2) | val    71.9  delivered  58.5  on-time 71% | critic    nan |   159s
+gen   65 | train    69.9 (best    91.4) | val    70.1  delivered  57.9  on-time 72% | critic    nan |   172s
+gen   70 | train    71.7 (best    87.2) | val    69.6  delivered  57.8  on-time 70% | critic    nan |   185s
+gen   75 | train    71.8 (best    90.0) | val    71.6  delivered  57.8  on-time 71% | critic    nan |   198s
+gen   80 | train    70.5 (best    93.3) | val    71.4  delivered  58.2  on-time 69% | critic    nan |   210s
+gen   85 | train    66.8 (best    87.4) | val    70.8  delivered  57.8  on-time 72% | critic    nan |   223s
+gen   90 | train    71.6 (best    93.7) | val    70.5  delivered  57.8  on-time 72% | critic    nan |   236s
+gen   95 | train    73.3 (best    97.8) | val    72.4  delivered  58.5  on-time 71% | critic    nan |   249s
+gen  100 | train    71.7 (best   102.9) | val    70.5  delivered  58.2  on-time 69% | critic    nan |   262s
+gen  105 | train    71.6 (best    94.5) | val    70.9  delivered  57.9  on-time 71% | critic    nan |   275s
+gen  110 | train    65.8 (best    95.3) | val    72.1  delivered  58.3  on-time 70% | critic    nan |   287s
+gen  115 | train    72.4 (best    91.1) | val    71.7  delivered  58.2  on-time 70% | critic    nan |   300s
+gen  119 | train    67.4 (best    83.3) | val    72.4  delivered  58.4  on-time 70% | critic    nan |   310s
+best validation fleet score 72.9 at generation 45 (23040 episodes, 310s) -> models/fleet_cem_cooperative.npz
+
+=== dqn_cooperative: method=dqn mode=cooperative robots=8 generations=120 population=12 ===
+gen    0 | train   -32.6 (best    -5.7) | val    19.0  delivered  36.5  on-time 82% | critic  0.079 |     5s
+gen    5 | train    40.5 (best    67.7) | val    25.0  delivered  34.1  on-time 78% | critic  0.096 |    19s
+gen   10 | train    32.3 (best    58.9) | val    32.8  delivered  41.2  on-time 59% | critic  0.078 |    35s
+gen   15 | train    28.9 (best    49.7) | val    28.4  delivered  39.3  on-time 56% | critic  0.079 |    51s
+gen   20 | train    27.8 (best    64.7) | val    28.1  delivered  41.8  on-time 53% | critic  0.079 |    68s
+gen   25 | train    19.3 (best    38.9) | val    21.1  delivered  40.3  on-time 41% | critic  0.079 |    86s
+gen   30 | train    26.2 (best    52.7) | val    25.0  delivered  40.4  on-time 50% | critic  0.077 |   103s
+gen   35 | train    27.8 (best    57.6) | val    30.3  delivered  43.1  on-time 50% | critic  0.082 |   120s
+gen   40 | train    30.5 (best    61.9) | val    18.1  delivered  35.4  on-time 55% | critic  0.080 |   137s
+gen   45 | train    21.6 (best    57.1) | val    20.2  delivered  40.4  on-time 49% | critic  0.084 |   153s
+gen   50 | train    23.8 (best    48.9) | val    23.4  delivered  42.3  on-time 52% | critic  0.083 |   168s
+gen   55 | train    27.9 (best    49.4) | val    19.5  delivered  37.5  on-time 49% | critic  0.074 |   184s
+gen   60 | train    28.7 (best    52.9) | val    27.8  delivered  42.1  on-time 52% | critic  0.077 |   201s
+gen   65 | train    28.5 (best    52.4) | val    29.9  delivered  42.2  on-time 52% | critic  0.079 |   217s
+gen   70 | train    33.3 (best    56.5) | val    25.0  delivered  40.4  on-time 55% | critic  0.077 |   233s
+gen   75 | train    28.7 (best    55.7) | val    25.9  delivered  40.2  on-time 53% | critic  0.076 |   249s
+gen   80 | train    25.0 (best    53.5) | val    21.3  delivered  39.5  on-time 54% | critic  0.077 |   265s
+gen   85 | train    20.8 (best    58.1) | val    19.8  delivered  40.9  on-time 48% | critic  0.074 |   281s
+gen   90 | train    26.7 (best    58.7) | val    24.3  delivered  39.8  on-time 59% | critic  0.074 |   297s
+gen   95 | train    22.2 (best    52.0) | val    23.6  delivered  40.7  on-time 53% | critic  0.082 |   313s
+gen  100 | train    25.4 (best    54.2) | val    19.9  delivered  38.6  on-time 56% | critic  0.077 |   329s
+gen  105 | train    16.5 (best    44.6) | val    20.4  delivered  39.3  on-time 54% | critic  0.080 |   345s
+gen  110 | train    22.8 (best    50.0) | val    20.5  delivered  38.2  on-time 54% | critic  0.074 |   361s
+gen  115 | train    21.2 (best    50.1) | val    27.4  delivered  40.5  on-time 52% | critic  0.076 |   377s
+gen  119 | train    26.3 (best    45.1) | val    23.9  delivered  39.2  on-time 56% | critic  0.072 |   391s
+best validation fleet score 32.8 at generation 10 (7680 episodes, 391s) -> models/fleet_dqn_cooperative.npz

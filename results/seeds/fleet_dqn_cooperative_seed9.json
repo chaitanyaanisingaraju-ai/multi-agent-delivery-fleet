@@ -1,0 +1,177 @@
+{
+  "method": "dqn",
+  "mode": "cooperative",
+  "protocol": "auction",
+  "team_weight": 1.0,
+  "validation_score": 28.99985750740558,
+  "generation": 15,
+  "episodes": 1024,
+  "species": 1,
+  "train": {
+    "method": "dqn",
+    "mode": "cooperative",
+    "generations": 120,
+    "population": 12,
+    "collaborations": 2,
+    "recorded_episodes": 32,
+    "shared_fraction": 0.5,
+    "specialise_sigma": 0.15,
+    "dqn_episodes": 64,
+    "elite_fraction": 0.5,
+    "sigma_init": 1.0,
+    "noise_init": 0.1,
+    "noise_final": 0.01,
+    "noise_decay": 0.97,
+    "rl_fraction": 0.25,
+    "rl_warmup": 2,
+    "actor_steps": 10,
+    "actor_lr": 0.001,
+    "critic_updates": 300,
+    "critic_lr": 0.001,
+    "critic_hidden": 64,
+    "batch_size": 256,
+    "buffer_capacity": 120000,
+    "epsilon_start": 0.4,
+    "epsilon_final": 0.05,
+    "validate_every": 5,
+    "validation_seeds": [
+      9001,
+      9002,
+      9003,
+      9004,
+      9005,
+      9006,
+      9007,
+      9008,
+      9009,
+      9010,
+      9011,
+      9012
+    ],
+    "episode_seed_start": 1000,
+    "seed": 9,
+    "workers": 0
+  },
+  "sim": {
+    "n_robots": 8,
+    "horizon": 600,
+    "protocol": "auction",
+    "team_weight": 1.0,
+    "k_tasks": 6,
+    "gamma": 0.99,
+    "arrival_rate": 0.1,
+    "surge_count": 2,
+    "surge_length": 30,
+    "surge_factor": 2.5,
+    "outbound_fraction": 0.7,
+    "priority_probs": [
+      0.6,
+      0.3,
+      0.1
+    ],
+    "priority_value": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "deadline_base": [
+      60.0,
+      35.0,
+      20.0
+    ],
+    "deadline_factor": [
+      4.0,
+      3.0,
+      2.2
+    ],
+    "escalation_rate": 0.0015,
+    "late_floor": 0.25,
+    "late_window": 60.0,
+    "undelivered_penalty": 0.5,
+    "battery_capacity": 100.0,
+    "e_dist": 0.22,
+    "e_tick": 0.04,
+    "e_idle": 0.005,
+    "carry_factor": 1.25,
+    "charge_rate": 4.0,
+    "charge_target": 0.95,
+    "charger_slots": 2,
+    "energy_cost": 0.01,
+    "strand_penalty": 4.0,
+    "failure_rate": 0.0006,
+    "repair_time": 70,
+    "strand_recovery": 100,
+    "lane_gap": 0.5,
+    "congestion_kappa": 0.7,
+    "dwell": 2,
+    "wait_ticks": 5,
+    "manual_hold": 25
+  },
+  "floor": {
+    "aisles": 14,
+    "bays": 9,
+    "aisle_pitch": 3.2,
+    "bay_pitch": 2.6,
+    "main_rows": [
+      0,
+      4,
+      8
+    ],
+    "stations": [
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        8
+      ],
+      [
+        8,
+        11
+      ]
+    ],
+    "docks": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        4,
+        13
+      ]
+    ],
+    "fast_rows": [
+      5,
+      6,
+      7
+    ],
+    "fast_weight": 1.8,
+    "main_speed": 1.4,
+    "aisle_speed": 1.0,
+    "main_capacity": 3,
+    "aisle_capacity": 2
+  }
+}

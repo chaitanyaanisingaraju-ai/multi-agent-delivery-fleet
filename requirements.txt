@@ -1,0 +1,13 @@
+numpy>=1.24
+pygame>=2.5
+PyYAML>=6.0
+matplotlib>=3.7
+pytest>=7.4
+networkx>=3.0
+# Delivery fleet: gradient methods (ccem_rl, cem_rl, dqn) and the PettingZoo interface.
+# The console, the baselines and the gradient-free methods (ccem, cem) run without these.
+torch>=2.0
+pettingzoo>=1.24
+gymnasium>=0.29
+# Legacy warehouse milestone only (single-agent PPO):
+stable-baselines3>=2.3
