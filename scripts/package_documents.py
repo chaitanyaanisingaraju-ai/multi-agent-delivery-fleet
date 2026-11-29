@@ -20,7 +20,7 @@ def main() -> int:
     with zipfile.ZipFile(OUT / f"{NAME}_Report_Overleaf.zip", "w", zipfile.ZIP_DEFLATED) as z:
         for path in [report / "main.tex", report / "numbers.tex"]:
             z.write(path, path.relative_to(report))
-        for folder in ("chapters", "figures"):
+        for folder in ("figures",):
             for path in sorted((report / folder).glob("*")):
                 if path.suffix in (".tex", ".png"):
                     z.write(path, path.relative_to(report))
